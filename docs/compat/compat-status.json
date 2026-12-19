@@ -1,8 +1,56 @@
 {
   "schema": 1,
-  "updatedAt": "2026-09-16T13:45:00.838Z",
-  "latestVerified": "0.1.5-rc.2",
+  "updatedAt": "2026-12-19T08:49:41.599Z",
+  "latestVerified": "0.3.0-rc.4",
   "runs": [
+    {
+      "schema": 1,
+      "version": "0.3.0-rc.4",
+      "date": "2026-12-19",
+      "ok": true,
+      "platforms": {
+        "darwin-arm64": "pass",
+        "win32-x64": "pass"
+      },
+      "reason": "",
+      "trigger": "schedule",
+      "detail": {
+        "darwin-arm64": {
+          "install": {
+            "ok": true,
+            "ms": 69160,
+            "reason": ""
+          },
+          "dumpConfig": {
+            "ok": true,
+            "ms": 200,
+            "reason": ""
+          },
+          "healthCheck": {
+            "ok": true,
+            "reason": "",
+            "ms": 2937
+          }
+        },
+        "win32-x64": {
+          "install": {
+            "ok": true,
+            "ms": 113934,
+            "reason": ""
+          },
+          "dumpConfig": {
+            "ok": true,
+            "ms": 325,
+            "reason": ""
+          },
+          "healthCheck": {
+            "ok": true,
+            "reason": "",
+            "ms": 4027
+          }
+        }
+      }
+    },
     {
       "schema": 1,
       "version": "0.1.5-rc.2",
