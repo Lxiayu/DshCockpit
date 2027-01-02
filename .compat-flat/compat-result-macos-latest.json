@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "package": "@deepseek-ai/dsh",
-  "version": "0.1.5-rc.2",
+  "version": "0.4.0-rc.2",
   "platform": "darwin-arm64",
   "ok": true,
-  "startedAt": "2026-09-16T13:43:28.828Z",
-  "finishedAt": "2026-09-16T13:44:06.482Z",
+  "startedAt": "2027-01-02T09:50:19.879Z",
+  "finishedAt": "2027-01-02T09:52:12.171Z",
   "gates": {
     "install": {
       "ok": true,
-      "ms": 31378,
+      "ms": 105372,
       "reason": ""
     },
     "dumpConfig": {
       "ok": true,
-      "ms": 166,
+      "ms": 420,
       "reason": ""
     },
     "healthCheck": {
       "ok": true,
       "reason": "",
-      "ms": 5432
+      "ms": 5479
     }
   },
   "reason": ""
